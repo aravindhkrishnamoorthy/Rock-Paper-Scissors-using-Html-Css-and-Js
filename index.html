@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RockPaperScissor</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        
+    </style>
+</head>
+<body>
+    <div class="game-container">
+        <header>
+        <h3>Rock Paper Scissor Game</h3>
+        </header>
+        
+        <main>
+            <div class="play-buttons">
+                <button class="rock-button" onclick="
+                Final('Rock')
+                "><img src="images/Rock-image.png" alt="rock" class="choice-image"></button>
+
+                <button class="paper-button" onclick="
+                    Final('Paper');
+                "><img src="images/Paper-image.png" alt="paper" class="choice-image"></button>
+
+                <button class="scissor-button" onclick="
+                    Final('Scissors');
+                "><img src="images/Scissors-image.png" alt="scissors" class="choice-image"></button>
+            </div>
+
+            <p class="display_user_choice"></p>
+
+            <p class="display-winner"></p>
+
+            <p class="display_choice"></p>
+
+            <p class="game_count">
+                Wins: 0,
+                Loses: 0,
+                Ties: 0
+            </p>
+
+            <div class="reset-button-column">
+                <button class="reset-button" onclick="
+                    ResetScore();
+                ">Reset Score</button>
+                <button class="autoplay-button" onclick="
+                    autoplay();
+                ">Autoplay</button>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

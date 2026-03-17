@@ -1,0 +1,73 @@
+body{
+    background-color: #121212;
+    color: white;
+    margin: 0;
+    padding: 0;  
+}
+.game-container{
+    border: 1px solid rgb(233, 224, 224);
+    height: 100%;
+    width: 500px;
+    margin-left: 430px;
+    margin-top: 50px;
+    background-color: #212121;
+    box-shadow: 0 0 10px rgb(233, 224, 224);
+    border-radius: 10px;
+}
+h3{
+    font-size: 30px;
+    font-weight: 700;
+}
+.rock-button, .paper-button, .scissor-button{
+    border: none;
+    background-color: black;
+    padding: 0;
+    cursor: pointer;
+    border-radius: 50%;
+    border: 3px solid #3498db;
+}
+.choice-image{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+.paper-button{
+    margin-left: 10px;
+    margin-right: 10px;
+}
+header{
+    text-align: center;
+}
+.play-buttons{
+    text-align: center;
+}
+p{
+    font-size: 20px;
+    text-align: center;
+}
+.reset-button-column{
+    text-align: center;
+}
+.reset-button, .autoplay-button{ 
+    border: none;
+    background-color: DarkBlue;
+    color: white;
+    font-weight: 500;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 5px;
+    padding: 8px 12px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+.reset-button:hover{
+    background-color: #3498db;
+    color: white;
+}
+.display-choice-image{
+    height: 80px;
+    border-radius: 50%;
+}
+.autoplay-button{
+    margin-left: 10px;
+}
