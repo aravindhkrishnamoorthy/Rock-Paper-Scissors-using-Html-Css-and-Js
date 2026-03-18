@@ -71,3 +71,8 @@ p{
 .autoplay-button{
     margin-left: 10px;
 }
+.keys{
+    text-align: center;
+    padding-bottom: 12px;
+    font-size: 20px;
+}
